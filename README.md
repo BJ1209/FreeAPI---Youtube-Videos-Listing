@@ -27,11 +27,6 @@ A React application that fetches and displays YouTube videos from the FreeAPI, f
 ### Installation
 
 1. Clone the repository:
-
-   ```bash
-   git clone <repository-url>
-   cd "freeapi - youtube videos listing"
-   ```
 2. Install dependencies:
 
    ```bash
